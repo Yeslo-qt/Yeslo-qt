@@ -11,9 +11,9 @@
 - 🛠 Main Tech Stack: **Python**, **Go**, and **.NET**.
 - 🐳 Proficient in containerization with **Docker** & relational databases (**PostgreSQL**, **MySQL**).
 - ⚙️ Strong advocate for Clean Architecture, CI/CD practices, and version control via **Git**.
-- 💻 Building scalable, high-performance backend systems & microservices.
-- 🛠 Frameworks & Tech: **FastAPI**, **Django**, **ASP.NET Core**, **Redis**, **RabbitMQ**.
-- 🐳 Infrastructure & DB: **Docker**, **Linux**, **PostgreSQL**, **MySQL**.
+- 💻 Building scalable, high-performance backend systems & microservices (REST API / RFC 7807).
+- 🛠 Frameworks & Tech: **FastAPI**, **Django**, **ASP.NET Core**, **SQLAlchemy**, **Alembic**, **Taskiq**, **sqlc**, **Redis**, **RabbitMQ**.
+- 📊 Observability & Tooling: **Prometheus**, **OpenTelemetry**, **uv**, **Ruff**, **Mypy**, **Docker**, **Linux**.
 
 ---
 
