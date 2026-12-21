@@ -1,7 +1,7 @@
 # 👋 Hi there, I'm Yeslo!
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Software+Engineer;Backend+Developer;Python+%7C+Go+%7C+.NET;Open+Source+Enthusiast" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Distributed+Systems+Engineer;HighLoad+Backend+Architect;Python+%7C+Go+%7C+.NET;Scalable+APIs+%26+Microservices" alt="Typing SVG" />
 </p>
 
 ---
