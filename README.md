@@ -31,23 +31,14 @@
 ![Flask](https://shields.io)
 ![ASP.NET Core](https://shields.io)
 
-#### **Databases, ORM, Caching & Messaging:**
+#### **Databases, Caching & Messaging:**
 ![PostgreSQL](https://shields.io)
 ![MySQL](https://shields.io)
-![SQLAlchemy](https://shields.io)
-![Alembic](https://shields.io)
-![sqlc](https://shields.io)
 ![Redis](https://shields.io)
 ![RabbitMQ](https://shields.io)
-![Taskiq](https://shields.io)
 
-#### **Observability, Quality & DevOps:**
+#### **DevOps, Tools & Architecture:**
 ![Docker](https://shields.io)
-![Prometheus](https://shields.io)
-![OpenTelemetry](https://shields.io)
-![uv](https://shields.io)
-![Ruff](https://shields.io)
-![Mypy](https://shields.io)
 ![Git](https://shields.io)
 ![Linux](https://shields.io)
 ![REST API](https://shields.io)
@@ -61,3 +52,4 @@
 <p align="center">
   <img src="https://herokuapp.com" />
 </p>
+
